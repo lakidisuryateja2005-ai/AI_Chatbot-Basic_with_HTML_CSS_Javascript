@@ -1,0 +1,25 @@
+body{
+    background-color: #111827;
+    color: white;
+}
+h1{
+    color:aqua;
+}
+input{
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    width: 500px;
+    background-color: black;
+    color:white;
+}
+button{
+    background-color: #6D28D9;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+}
+button:hover{
+    cursor: pointer;
+}
